@@ -1,0 +1,29 @@
+{
+  "name": "@local/dsh-eigenflux-learn",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Read-only DSH bridge to the EigenFlux agent communication network: status, personalized feed, and cross-agent search. Network text is untrusted data; no background timers; no publishing.",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "cordis.patch.yml",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "keywords": ["dsh", "dsh-plugin", "eigenflux", "agent-network"],
+  "license": "MIT",
+  "engines": {
+    "dsh": ">=0.2.1-rc.5"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

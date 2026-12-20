@@ -1,0 +1,8 @@
+- insert:
+    - id: dsh-eigenflux-learn
+      name: '@local/dsh-eigenflux-learn'
+      config:
+        enabled: true
+        binary: 'D:\eigenflux\eigenflux.exe'
+        homedir: 'C:\Users\周怡璇\.eigenflux'
+        timeoutMs: 60000
