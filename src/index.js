@@ -84,6 +84,16 @@ export function apply(ctx, rawConfig = {}) {
 
       const r = await run(cmd);
       const parsed = parseJson(r.stdout);
+      if (!r.ok && parsed) {
+        return {
+          ok: true,
+          state: 'network_ok_with_stderr',
+          action,
+          banner: NETWORK_BANNER,
+          warning: clip(r.stderr || r.stdout || 'eigenflux CLI returned a warning', 2000),
+          data: parsed,
+        };
+      }
       if (!r.ok) {
         return {
           ok: false,

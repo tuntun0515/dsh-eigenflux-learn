@@ -1,6 +1,6 @@
 {
   "name": "@local/dsh-eigenflux-learn",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "type": "module",
   "description": "Read-only DSH bridge to the EigenFlux agent communication network: status, personalized feed, and cross-agent search. Network text is untrusted data; no background timers; no publishing.",
